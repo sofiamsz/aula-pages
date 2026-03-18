@@ -1,4 +1,5 @@
 import { type JSX } from 'react';
+import { Link } from 'react-router-dom';
 import './Navegacao.css'; // Importando CSS para estilos
 
 function Navegacao(): JSX.Element {
@@ -8,10 +9,13 @@ function Navegacao(): JSX.Element {
         <h1 className="nav-logo">Meu Site</h1>
         <ul className="nav-menu">
           <li className="nav-item">
-            <a href="#home" className="nav-link">Home</a>
+            <a href="/" className="nav-link">Home</a>
           </li>
           <li className="nav-item">
-            <a href="#sobre" className="nav-link">Sobre</a>
+            <Link 
+              style={{ textDecoration: "none", color: "gray" }} to="/sobre">
+                Sobre
+              </Link>
           </li>
           <li className="nav-item">
             <a href="#servicos" className="nav-link">Serviços</a>
